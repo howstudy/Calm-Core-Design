@@ -1,8 +1,8 @@
 # Calm Core Design
 
-> **Calm Core Design** — A warm, minimalist design system inspired by Claude UI aesthetics.
+> **Calm Core Design** — A warm, minimalist design Skill inspired by Claude UI aesthetics.
 >
-> **Calm Core Design** — 一套温暖、克制、有纸张感的数字设计规范。
+> **Calm Core Design** — 一套温暖、克制、有纸张感的数字设计Skill。
 
 ---
 
@@ -10,7 +10,7 @@
 
 **Calm Core Design** is a structured design instruction set that defines a complete **"Calm Core" aesthetic system**. It can be used directly as a system prompt or context to guide AI (in image generation, UI code, music creation, etc.) to strictly follow this warm, restrained, and tactile design language.
 
-**Calm Core Design** 是一份结构化的设计指令集，定义了完整的 **“宁静核心”** 设计美学体系。它可以直接作为系统提示词或上下文，在生图、页面代码、生成音乐等场景中，引导 AI 严格遵循这套温暖、克制、有温度的设计语言。
+**Calm Core Design** 是一份结构化的设计Skill，定义了完整的 **“宁静核心”** 设计美学体系。它可以直接作为系统提示词或上下文，在生图、页面代码、生成音乐等场景中，引导 AI 严格遵循这套温暖、克制、有温度的设计语言。
 
 ---
 
