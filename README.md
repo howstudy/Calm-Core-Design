@@ -3,7 +3,7 @@
 > **Calm Core Design** — A warm, minimalist design Skill inspired by Claude UI aesthetics.
 >
 > **Calm Core Design** — 一套温暖、克制、有纸张感的数字设计Skill。
-
+https://github.com/user-attachments/assets/fdea1386-2862-407c-a5e6-e211ae777681
 ---
 
 ## 📖 Introduction ｜ 简介
