@@ -6,9 +6,11 @@
 
 ---
 ## 宣传片
-一分钟看Calm Core Design
+**一分钟看Calm Core Design**
 https://github.com/user-attachments/assets/fdea1386-2862-407c-a5e6-e211ae777681
+
 ---
+
 ## 📖 Introduction ｜ 简介
 
 **Calm Core Design** is a structured design instruction set that defines a complete **"Calm Core" aesthetic system**. It can be used directly as a system prompt or context to guide AI (in image generation, UI code, music creation, etc.) to strictly follow this warm, restrained, and tactile design language.
